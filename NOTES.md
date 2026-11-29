@@ -1,7 +1,7 @@
 # Code notes
 
 Source files carry no comments, so the built userscript ships without any. Everything that
-would have been a comment lives here, per file. Keep it in step with the code.
+would have been a comment lives here, per file.
 
 ## build.mjs
 
