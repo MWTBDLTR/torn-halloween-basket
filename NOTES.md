@@ -1,8 +1,5 @@
 # Code notes
 
-Source files carry no comments, so the built userscript ships without any. Everything that
-would have been a comment lives here, per file.
-
 ## build.mjs
 
 Bundles `src/` into a single Tampermonkey userscript.
@@ -30,7 +27,7 @@ Bundles `src/` into a single Tampermonkey userscript.
 
 ## src/meta.txt
 
-The userscript header. The only `//` lines that ship; Tampermonkey needs them.
+The userscript header. The only `//` lines that ship; script manager needs them.
 
 ## src/upgrades.js
 
@@ -70,8 +67,8 @@ states a cost, which is why `pending` exists.
 ## src/storage.js
 
 GM storage with a `localStorage` fallback, keys prefixed `hbr_` like the other scripts'
-prefixes. A write that fails (storage unavailable) is ignored: costs are just not remembered, and the
-exchange lock falls back to locked on the next paint.
+prefixes. A write that fails (storage unavailable) is ignored, and exchange lock falls back 
+to locked on the next paint.
 
 Torn only states a cost in the confirmation box after an upgrade is clicked, so `rememberCost`
 keeps each one seen, as `hbr_costs = { [upgradeId]: treats }`, and `knownCosts` reads them
