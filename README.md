@@ -1,6 +1,6 @@
 # Torn Halloween Basket Route
 
-A Tampermonkey userscript for [Torn](https://www.torn.com) that marks the recommended Halloween
+A userscript for [Torn](https://www.torn.com) that marks the recommended Halloween
 Basket upgrade route on the basket's upgrade wheel.
 
 When you open the basket on the Items page, it:
@@ -14,7 +14,7 @@ When you open the basket on the Items page, it:
   guide,
 - adds a "Lock exchange" checkbox next to Exchange all treats, ticked by default, that
   blocks the button so it can't spend your treats by accident,
-- keeps the wheel centred when the window is narrow.
+- keeps the wheel centered when the window is narrow.
 
 Upgrades bought out of order count as done, and the route picks up from the next one.
 
@@ -23,7 +23,7 @@ button. It never clicks anything and makes no requests, in line with Torn's rule
 
 ## Install
 
-With Tampermonkey installed, open
+With a script manager installed, open
 [torn_halloween_basket.user.js](https://github.com/MWTBDLTR/torn-halloween-basket/raw/main/dist/torn_halloween_basket.user.js)
 and click Install. Updates are offered automatically when the version changes.
 
